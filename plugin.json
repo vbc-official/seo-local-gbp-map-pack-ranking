@@ -1,0 +1,17 @@
+{
+  "name": "seo-local-gbp-map-pack-ranking",
+  "displayName": "Local SEO, Google Business Profile, and Map Pack Optimization (Tối ưu Local SEO, Google Business Profile và thứ hạng Map Pack)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-local-gbp-map-pack-ranking",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Local SEO, Google Business Profile, and Map Pack Optimization | Tối ưu Local SEO, Google Business Profile và thứ hạng Map Pack - Tối ưu hồ sơ Google Business Profile",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-local-gbp-map-pack-ranking (Tối ưu Local SEO, Google Business Profile và thứ hạng Map Pack) to my current task",
+    "Validate inputs and checklist for seo-local-gbp-map-pack-ranking"
+  ]
+}
